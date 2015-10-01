@@ -1,0 +1,1 @@
+1. Watchify doesn't rebuild when files imported with 'glsl-import' are changed.
